@@ -3,6 +3,12 @@ The Dark Hordes - Changelog
 
 Version 1.2.2.1-dev:
 --------------------
+* Graphics:
+  * Applied additional portraits for variations.
+
+* Scenarios:
+  * S10 - Return to the Northlands:
+    * Fixed a bug.
 
 
 Version 1.2.2.1:
