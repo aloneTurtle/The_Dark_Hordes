@@ -1,8 +1,8 @@
 The Dark Hordes - Changelog
 ===========================
 
-Version 1.2.3-dev:
-------------------
+Version 1.2.3.f:
+----------------
 * General:
   * Updated Art Licenses.
 
