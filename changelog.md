@@ -1,8 +1,8 @@
 The Dark Hordes - Changelog
 ===========================
 
-Version 1.2.2.1-dev:
---------------------
+Version 1.2.3:
+--------------
 * Graphics:
   * Applied additional portraits for variations.
 
